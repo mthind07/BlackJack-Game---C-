@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|c:\\users\\user\\downloads\\blackjack - student-20250608t225742z-1-001\\blackjack - student\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:hand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\resource1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:resource1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E34A25B-2A2A-48C1-81D2-4575D9DA5602}|BlackJack.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:991292014:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Resource1.resx",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Resource1.resx",
+              "RelativeDocumentMoniker": "Resource1.resx",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Resource1.resx",
+              "RelativeToolTip": "Resource1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-10T03:26:45.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T03:26:43.731Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T20:21:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Deck.cs",
+              "RelativeDocumentMoniker": "Deck.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Deck.cs",
+              "RelativeToolTip": "Deck.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEIAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T03:26:34.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hand.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Hand.cs",
+              "RelativeDocumentMoniker": "Hand.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Hand.cs",
+              "RelativeToolTip": "Hand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEEAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T03:26:38.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Card.cs",
+              "RelativeDocumentMoniker": "Card.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\BlackJack - Student-20250608T225742Z-1-001\\BlackJack - Student\\Card.cs",
+              "RelativeToolTip": "Card.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T03:26:40.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
